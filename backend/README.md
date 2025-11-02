@@ -1,0 +1,1 @@
+Start the backend with `npm install` then `npm run dev`. Update .env for SPOONACULAR_KEY and DATABASE_URL.
